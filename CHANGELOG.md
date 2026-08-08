@@ -1,3 +1,10 @@
+## [1.0.1](https://github.com/cyborium/patched-up/compare/v1.0.0...v1.0.1) (2026-08-08)
+
+
+### Bug Fixes
+
+* skip share tracking patch when fingerprint doesn't match ([337dc65](https://github.com/cyborium/patched-up/commit/337dc65b4b4317f985767754dd2c01f5c0875e52))
+
 # 1.0.0 (2026-08-08)
 
 
