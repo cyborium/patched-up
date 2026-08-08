@@ -1,5 +1,5 @@
 {
-  "version": "1.10.0",
+  "version": "1.0.0",
   "patches": [
     {
       "name": "Change package name",
@@ -78,6 +78,8 @@
       "dependencies": [],
       "compatiblePackages": {
         "com.ebay.kleinanzeigen": [
+          "2026.32.0",
+          "2026.27.0",
           "2026.16.1",
           "2026.14.2",
           "2026.14.0"
@@ -92,6 +94,8 @@
       "dependencies": [],
       "compatiblePackages": {
         "com.ebay.kleinanzeigen": [
+          "2026.32.0",
+          "2026.27.0",
           "2026.16.1",
           "2026.14.2",
           "2026.14.0"
