@@ -27,8 +27,8 @@ The goal of this project is to migrate missing ReVanced patches to Morphe and ke
 
 | App | Package | Version | Patches |
 |---|---|---|---|
-| Google News 🎯🌎 | `com.google.android.apps.magazines` | [![Google News](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fdocbt%2Fpatched-up%2Fmain%2Fversions.json&query=%24.googleNews&label=&color=blue&style=flat-square)](versions.json) | Custom Tabs, GMS Support |
-| Kleinanzeigen 🎯 | `com.ebay.kleinanzeigen` | [![Kleinanzeigen](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fdocbt%2Fpatched-up%2Fmain%2Fversions.json&query=%24.kleinanzeigen&label=&color=blue&style=flat-square)](versions.json) | Hide Ads, Hide Pur, Remove Tracking Params |
+| Google News 🎯🌎 | `com.google.android.apps.magazines` | [![Google News](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcyborium%2Fpatched-up%2Fmain%2Fversions.json&query=%24.googleNews&label=&color=blue&style=flat-square)](versions.json) | Custom Tabs, GMS Support |
+| Kleinanzeigen 🎯 | `com.ebay.kleinanzeigen` | [![Kleinanzeigen](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcyborium%2Fpatched-up%2Fmain%2Fversions.json&query=%24.kleinanzeigen&label=&color=blue&style=flat-square)](versions.json) | Hide Ads, Hide Pur, Remove Tracking Params |
 
 > 🌎 Supports MicroG integration.
 >
@@ -64,6 +64,8 @@ The goal of this project is to migrate missing ReVanced patches to Morphe and ke
 | 🔕 Hide Pur | Hides the Pur ad-free subscription option from the settings menu. |
 | 🔗 Remove Tracking Params | Removes UTM tracking parameters from URLs shared via the in-app share function. |
 
+> ✅ **Verified working on Kleinanzeigen 2026.32.0** (Hide Ads + Hide Pur).
+
 &nbsp;
 ## How to use
 
@@ -76,8 +78,8 @@ The goal of this project is to migrate missing ReVanced patches to Morphe and ke
 
 1. Install **Morphe Manager** and set up **MicroG** following the [Morphe MicroG guide](https://morphe.software/microg)
 2. In Morphe Manager, add this repository as a patch source:
-   **https://github.com/docbt/patched-up**
-   Or use the quick-add link: **https://morphe.software/add-source?github=docbt/patched-up**
+   **https://github.com/cyborium/patched-up**
+   Or use the quick-add link: **https://morphe.software/add-source?github=cyborium/patched-up**
 3. In Morphe Manager settings, enable **Expert Mode** to select patches individually
 4. Select your app and apply the patches:
 
