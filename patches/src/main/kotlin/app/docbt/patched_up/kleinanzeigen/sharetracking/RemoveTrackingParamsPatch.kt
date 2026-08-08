@@ -28,6 +28,6 @@ val removeTrackingParamsPatch = bytecodePatch(
         // Returning p0 (the first argument = the original URL) immediately
         // skips the UTM construction entirely.
         // This covers both ad sharing (called from e.h()) and store sharing (direct call).
-        ShareUrlParamBuilderFingerprint.method.addInstruction(0, "return-object p0")
+        ShareUrlParamBuilderFingerprint.methodOrNull?.addInstruction(0, "return-object p0")
     }
 }
